@@ -128,4 +128,8 @@ In addition to adding custom package sources in your Visual Studio setup, the on
 
 ![img](https://adamosoftware.blob.core.windows.net/images/XKIAFDZA20.png)
 
-This screenshot is taken from a closed-source project that use several of my open-source packages. (The "AO." naming convention reflects my recognition that these things, while useful in my own environment, are too opinionated and unique for wider adoption, though they are out there for anyone to check out.) This [blog](https://www.meziantou.net/defining-nuget-sources-in-the-csproj.htm) was helpful to me when figuring this out.
+This screenshot is taken from a closed-source project that use several of my open-source packages. (The "AO." naming convention reflects my recognition that these things, while useful in my own environment, are too opinionated and unique for wider adoption. But they are out there for anyone to check out.) This [blog](https://www.meziantou.net/defining-nuget-sources-in-the-csproj.htm) was helpful to me when figuring this out.
+
+Once you've done this, you can install and manage packages in your projects in the usual way -- either with the Visual Studio Manage Packages dialog or the command line.
+
+![img](https://adamosoftware.blob.core.windows.net/images/C6MR06DZE5.png)
