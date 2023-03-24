@@ -123,3 +123,9 @@ Once you're building and hosting packages, the last step is to start consuming t
 ![img](https://adamosoftware.blob.core.windows.net/images/AATQORZ1S0.png)
 
 My experience is all with public/unsecured hosting locations. I have to bear that in mind when building packages used with closed-source projects. For reusable code that works with proprietary/closed-source things, I take care to write methods that accept open database connections (`IDbConnection` or `SqlConnection`) rather than opening connections themselves, for example. I take care not to include sensitive configuration within the packages themselves. You can see in this dialog screenshot I have an `Aerie CDN` package source. I've blurred out the URL. Although it's true anyone with the URL would be able to use it as a package source, the methods within the installed .dlls would fail unless the caller already had access to Aerie assets. It would be possible to setup a secure hosting location. This is what Telerik does, for example, to secure their licensed products. But I've never set up this king of thing before.
+
+In addition to adding custom package sources in your Visual Studio setup, the one other useful thing to do is to enable your projects themselves to restore packages from custom sources. This comes into play with continuous integration solutions where the build machine is different from the dev machine. The one thing I do is add the `RestoreAdditionalProjectSources` tag:
+
+![img](https://adamosoftware.blob.core.windows.net/images/XKIAFDZA20.png)
+
+This screenshot is taken from a closed-source project that use several of my open-source packages. (The "AO." naming convention reflects my recognition that these things, while useful in my own environment, are too opinionated and unique for wider adoption, though they are out there for anyone to check out.) This [blog](https://www.meziantou.net/defining-nuget-sources-in-the-csproj.htm) was helpful to me when figuring this out.
