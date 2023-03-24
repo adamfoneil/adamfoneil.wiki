@@ -1,3 +1,5 @@
+This is work in progress, not much to see here.
+
 - Code is a liability, so always try to have less
 - Minimize context switching.
 
