@@ -21,7 +21,7 @@ In the cases where I need something like a project reference or dependency, I us
 
 ![img](https://adamosoftware.blob.core.windows.net/images/CAW48YLYJ4.png)
 
-Here's the RCL [.csproj](https://github.com/adamfoneil/UserVoice.RCL/blob/master/UserVoice.RCL/UserVoice.RCL.csproj):
+Here's the RCL [.csproj](https://github.com/adamfoneil/UserVoice.RCL/blob/master/UserVoice.RCL/UserVoice.RCL.csproj). Note the `Compile Include` items below:
 
 ```xml
 <Project Sdk="Microsoft.NET.Sdk.Razor">
