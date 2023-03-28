@@ -3,7 +3,7 @@ If you have code that you reuse or want to reuse among your portfolio of applica
 - a degraded debugging experience for package-based code. This is partly mitigated by relatively recent improvements in Visual Studio (for example). But I still run into situations occasionally where I need to remove a package and link the original project to my solution in order to debug something. 
 - some housekeeping is involved in managing package hosting, which I'll describe in detail here. The package build experience is very easy in recent Visual Studio/msbuild iterations. The remaining overhead has to do with uploading and managing packages at a hosting location. We'll get to that!
 
-Still, packaged code overall has been a force multiplier for my productivity, so don't let the trade-offs above deter you. I'll walk through a project of mine [UserVoice.RCL](https://github.com/adamfoneil/UserVoice.RCL) to show how I manage its package capability end-to-end. Note, I'm using Visual Studio entirely for my walkthrough.
+All that said, packaged code overall has been a force multiplier for my productivity, so don't let the trade-offs above deter you. I'll walk through a project of mine [UserVoice.RCL](https://github.com/adamfoneil/UserVoice.RCL) to show how I manage its package capability end-to-end. Note, I'm using Visual Studio entirely for my walkthrough.
 
 ---
 
